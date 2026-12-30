@@ -1,22 +1,6 @@
-# Core async HTTP
 httpx>=0.27.0
 aiohttp>=3.9.0
-
-# Crypto (AES)
 pycryptodome>=3.20.0
-
-# Google Play scraping (for app version)
 google-play-scraper>=1.2.7
-
-# Protobuf decoding
 protobuf-decoder>=0.1.0
-
-# Your local modules (not pip-installable — must be present in the same folder):
-# - message_ids.py
-# - JXETeam_pb2.py
-# - JXEFF_pb2.py
-# - matchmaking_protocol.py
-# - config.py
-# - craftland_tracker.py
-# - dashboard_server.py
-# - auth_layer.py
+protobuf>=4.25.0
